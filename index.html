@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade With GAUTAM JHA LEARNING ( OFFICIAL) | Live Market Updates</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Great Vibes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base Setup */
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #020b07;
+            /* Deep dark forest green / black radial gradient with bright emerald glow centered behind top profile */
+            background-image: 
+                radial-gradient(circle at 50% 18%, rgba(14, 92, 53, 0.72) 0%, rgba(7, 46, 27, 0.45) 32%, rgba(4, 26, 16, 0.85) 60%, #020b07 100%);
+            background-attachment: fixed;
+            color: #f3f4f6;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Script Title Font & Gradient */
+        .font-script {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        .title-gradient {
+            background: linear-gradient(90deg, #e5e87a 0%, #86efac 42%, #4ade80 65%, #e5e87a 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            /* Subtle drop shadow for depth */
+            filter: drop-shadow(0 4px 18px rgba(74, 222, 128, 0.18));
+        }
+
+        /* Profile Avatar Glowing Gradient Border */
+        .avatar-ring {
+            background: linear-gradient(180deg, #f3e89c 0%, #86efac 45%, #22c55e 100%);
+            padding: 4px;
+            border-radius: 9999px;
+            box-shadow: 
+                0 0 28px rgba(52, 211, 153, 0.35),
+                0 0 60px rgba(16, 185, 129, 0.18);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+        }
+
+        .avatar-ring:hover {
+            transform: scale(1.03);
+            box-shadow: 
+                0 0 36px rgba(52, 211, 153, 0.5),
+                0 0 75px rgba(16, 185, 129, 0.28);
+        }
+
+        /* Live Status Badge Pulse */
+        @keyframes pulseGlow {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 1;
+                box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7);
+            }
+            50% {
+                transform: scale(1.08);
+                opacity: 0.85;
+                box-shadow: 0 0 0 6px rgba(52, 211, 153, 0);
+            }
+        }
+
+        .live-dot {
+            animation: pulseGlow 2s infinite;
+        }
+
+        /* Primary CTA Button */
+        .cta-btn {
+            background: linear-gradient(90deg, #6ee7b7 0%, #10b981 100%);
+            box-shadow: 
+                0 8px 28px rgba(16, 185, 129, 0.42),
+                0 0 0 1px rgba(110, 231, 183, 0.3) inset;
+            transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2.5px);
+            background: linear-gradient(90deg, #a7f3d0 0%, #34d399 100%);
+            box-shadow: 
+                0 12px 34px rgba(52, 211, 153, 0.58),
+                0 0 0 1px rgba(255, 255, 255, 0.4) inset;
+        }
+
+        .cta-btn:active {
+            transform: translateY(0px);
+        }
+
+        /* Feature Card Glassmorphism */
+        .feature-card {
+            background: rgba(6, 30, 20, 0.72);
+            border: 1px solid rgba(52, 211, 153, 0.16);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .feature-card:hover {
+            background: rgba(9, 41, 27, 0.85);
+            border-color: rgba(74, 222, 128, 0.42);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px -10px rgba(16, 185, 129, 0.22);
+        }
+
+        .icon-badge {
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(52, 211, 153, 0.18);
+            box-shadow: inset 0 0 12px rgba(52, 211, 153, 0.08);
+            transition: background 0.28s ease, transform 0.28s ease;
+        }
+
+        .feature-card:hover .icon-badge {
+            background: rgba(16, 185, 129, 0.22);
+            transform: scale(1.06);
+        }
+
+        /* Smooth Fade-In Entry Animations */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-up {
+            opacity: 0;
+            animation: fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .delay-1 { animation-delay: 0.08s; }
+        .delay-2 { animation-delay: 0.18s; }
+        .delay-3 { animation-delay: 0.28s; }
+        .delay-4 { animation-delay: 0.38s; }
+        .delay-5 { animation-delay: 0.48s; }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center px-4 py-10 sm:py-14 selection:bg-emerald-500/30 selection:text-emerald-200">
+
+    <!-- Main Content Container -->
+    <main class="w-full max-w-[660px] flex flex-col items-center">
+
+        <!-- 1. Top Status Badge -->
+        <div class="animate-fade-up mb-8 sm:mb-10">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#062417]/80 border border-emerald-400/20 shadow-[0_0_20px_rgba(16,185,129,0.12)] backdrop-blur-md">
+                <span class="relative flex h-2.5 w-2.5">
+                    <span class="live-dot absolute inline-flex h-full w-full rounded-full bg-emerald-400"></span>
+                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+                </span>
+                <span class="text-[11px] sm:text-xs font-semibold tracking-[0.18em] text-emerald-300 uppercase">
+                    Live Market Updates
+                </span>
+            </div>
+        </div>
+
+        <!-- 2. Profile Image Avatar -->
+        <!-- TIP: Apni photo lagane ke liye neeche img tag ke `src` mein apni image URL ya local file name (e.g. "photo.jpg") dalein -->
+        <div class="animate-fade-up delay-1 mb-7">
+            <a href="https://t.me/+0hQX3jGHIzVmNTc1" target="_blank" rel="noopener noreferrer" class="block avatar-ring w-[148px] h-[148px] sm:w-[164px] sm:h-[164px]">
+                <div class="w-full h-full rounded-full overflow-hidden bg-[#041a10]">
+                    <img 
+                        src="image_94400b.jpg" 
+                        alt="GAUTAM JHA LEARNING ( OFFICIAL)"
+                        class="w-full h-full object-cover object-center"
+                        onerror="this.onerror=null; this.src='https://placehold.co/400x400/0b3b24/e2e8b0?text=Gautam+Jha+Learning';"
+                    >
+                </div>
+            </a>
+        </div>
+
+        <!-- 3. Hero Typography -->
+        <div class="text-center animate-fade-up delay-2 mb-7">
+            <p class="text-[12px] sm:text-[13px] font-semibold tracking-[0.28em] text-[#d6df8a] uppercase mb-2">
+                Trade With
+            </p>
+            <h1 class="title-gradient font-bold text-[26px] sm:text-[38px] md:text-[42px] leading-[1.18] tracking-wide px-2 mb-4 select-none uppercase">
+                GAUTAM JHA LEARNING<span class="block text-[20px] sm:text-[26px] md:text-[28px] mt-1 tracking-[0.12em]">( OFFICIAL)</span>
+            </h1>
+            <p class="max-w-[430px] mx-auto text-[14px] sm:text-[15.5px] leading-relaxed text-[#b8ccc0] font-normal px-2">
+                Precise Futures &amp; Options calls, real-time trade ideas and risk-managed strategies — delivered straight to Telegram.
+            </p>
+        </div>
+
+        <!-- 4. Primary CTA Button -->
+        <div class="animate-fade-up delay-3 mb-11 sm:mb-12">
+            <a 
+                href="https://t.me/+0hQX3jGHIzVmNTc1" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="cta-btn inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full text-[#03190f] font-bold text-[15px] sm:text-[16px] tracking-tight"
+            >
+                <!-- Inline Telegram Paper Plane SVG -->
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                <span>Join Telegram</span>
+            </a>
+        </div>
+
+        <!-- 5. Feature Cards Stack -->
+        <section class="w-full flex flex-col gap-3.5 sm:gap-4 animate-fade-up delay-4">
+
+            <!-- Card 1: F&O Trades -->
+            <a href="https://t.me/+0hQX3jGHIzVmNTc1" target="_blank" rel="noopener noreferrer" class="feature-card rounded-2xl p-4 sm:p-5 flex items-center gap-4 sm:gap-5 group">
+                <div class="icon-badge shrink-0 w-12 h-12 sm:w-13 sm:h-13 rounded-full flex items-center justify-center text-emerald-400">
+                    <!-- Trending Up Chart SVG -->
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                        <polyline points="16 7 22 7 22 13"></polyline>
+                    </svg>
+                </div>
+                <div class="min-w-0">
+                    <h2 class="text-[16px] sm:text-[17px] font-bold text-white tracking-tight group-hover:text-emerald-200 transition-colors">
+                        F&amp;O Trades
+                    </h2>
+                    <p class="text-[13px] sm:text-[14px] text-[#9cb3a6] leading-snug mt-0.5">
+                        Daily Futures &amp; Options calls with precise entry, target and stop-loss levels.
+                    </p>
+                </div>
+            </a>
+
+            <!-- Card 2: Trade Provide -->
+            <a href="https://t.me/+0hQX3jGHIzVmNTc1" target="_blank" rel="noopener noreferrer" class="feature-card rounded-2xl p-4 sm:p-5 flex items-center gap-4 sm:gap-5 group">
+                <div class="icon-badge shrink-0 w-12 h-12 sm:w-13 sm:h-13 rounded-full flex items-center justify-center text-emerald-400">
+                    <!-- Telegram Paper Plane SVG -->
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </div>
+                <div class="min-w-0">
+                    <h2 class="text-[16px] sm:text-[17px] font-bold text-white tracking-tight group-hover:text-emerald-200 transition-colors">
+                        Trade Provide
+                    </h2>
+                    <p class="text-[13px] sm:text-[14px] text-[#9cb3a6] leading-snug mt-0.5">
+                        Receive real-time trade ideas and in-depth market analysis directly on Telegram.
+                    </p>
+                </div>
+            </a>
+
+            <!-- Card 3: F&O Strategies -->
+            <a href="https://t.me/+0hQX3jGHIzVmNTc1" target="_blank" rel="noopener noreferrer" class="feature-card rounded-2xl p-4 sm:p-5 flex items-center gap-4 sm:gap-5 group">
+                <div class="icon-badge shrink-0 w-12 h-12 sm:w-13 sm:h-13 rounded-full flex items-center justify-center text-emerald-400">
+                    <!-- Vertical Bar Chart SVG -->
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 3v18h18"></path>
+                        <path d="M18 17V9"></path>
+                        <path d="M13 17V5"></path>
+                        <path d="M8 17v-3"></path>
+                    </svg>
+                </div>
+                <div class="min-w-0">
+                    <h2 class="text-[16px] sm:text-[17px] font-bold text-white tracking-tight group-hover:text-emerald-200 transition-colors">
+                        F&amp;O Strategies
+                    </h2>
+                    <p class="text-[13px] sm:text-[14px] text-[#9cb3a6] leading-snug mt-0.5">
+                        Hedging, spreads and options strategies built for consistent risk management.
+                    </p>
+                </div>
+            </a>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
